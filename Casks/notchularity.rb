@@ -7,7 +7,7 @@ cask "notchularity" do
   desc "Black hole in the MacBook notch: swallow a window, get it back when you need it"
   homepage "https://github.com/kpostaagasi/notchularity"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Notchularity.app"
 

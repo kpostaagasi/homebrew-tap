@@ -1,6 +1,6 @@
 cask "notchularity" do
-  version "0.3.1"
-  sha256 "60b84c5d38830dc84e5642c27a066c5f36efe1e0ce2cadd61f52bcacb299f85a"
+  version "0.3.2"
+  sha256 "7201f581b0c5be2f762f9503562c8c1ec4799d08746a16aae6e75c9c5b2ed037"
 
   url "https://github.com/kpostaagasi/notchularity/releases/download/v#{version}/Notchularity.zip"
   name "Notchularity"

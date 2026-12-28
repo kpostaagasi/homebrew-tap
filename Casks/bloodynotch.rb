@@ -16,7 +16,6 @@ cask "bloodynotch" do
 
   zap trash: [
     "~/Library/Application Support/BloodyNotch",
-    "~/Library/Application Support/Notchularity",
     "~/Library/Preferences/com.kpostaagasi.bloodynotch.plist",
   ]
 end

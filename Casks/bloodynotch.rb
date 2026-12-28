@@ -7,8 +7,8 @@ cask "bloodynotch" do
   desc "Music, calendar, files and levels in the notch, which also holds your windows"
   homepage "https://github.com/kpostaagasi/bloodynotch"
 
-  depends_on macos: :sequoia
   depends_on arch: :arm64
+  depends_on macos: :sequoia
 
   app "BloodyNotch.app"
 
